@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Небольшой сайт о первых шагах в веб-разработке.">
+    <title>Веб с нуля — мой первый сайт</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Веб с нуля — на главную">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>веб с нуля</span>
+      </a>
+      <nav aria-label="Основная навигация">
+        <a href="#about">О проекте</a>
+        <a href="#steps">Первые шаги</a>
+        <a href="#result">Результат</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> МОЙ ПЕРВЫЙ САЙТ</p>
+          <h1 id="hero-title">Большие идеи<br>начинаются <span>с простого.</span></h1>
+          <p class="hero-description">
+            Это мой небольшой уголок в интернете и первый шаг в мир веб-разработки.
+            Здесь я разбираюсь, как устроены сайты, и учусь превращать идеи в страницы.
+          </p>
+          <a class="button" href="#about">Посмотреть проект <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="art-center">&lt;html&gt;</div>
+          <span class="spark spark-one">✳</span>
+          <span class="spark spark-two">✦</span>
+          <span class="art-label">идея → код → сайт</span>
+        </div>
+      </section>
+
+      <section class="intro section" id="about" aria-labelledby="about-title">
+        <div class="section-label"><span>01</span> ЗНАКОМСТВО</div>
+        <div class="intro-content">
+          <h2 id="about-title">Сайт — это не магия.<br><span>Это любопытство и практика.</span></h2>
+          <p>
+            За каждой веб-страницей стоят понятные инструменты. HTML задаёт структуру,
+            CSS отвечает за внешний вид, а браузер собирает всё вместе. Этот проект —
+            простой способ попробовать их в деле.
+          </p>
+        </div>
+      </section>
+
+      <section class="steps section" id="steps" aria-labelledby="steps-title">
+        <div class="section-label"><span>02</span> ПЕРВЫЕ ШАГИ</div>
+        <div class="steps-heading">
+          <h2 id="steps-title">Из чего складывается<br>веб-страница?</h2>
+          <p>Три понятные части — и можно начинать.</p>
+        </div>
+        <div class="card-grid">
+          <article class="step-card">
+            <span class="card-number">01 / СТРУКТУРА</span>
+            <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>HTML</h3>
+            <p>Создаёт основу страницы: заголовки, текст, ссылки и смысловые разделы.</p>
+          </article>
+          <article class="step-card step-card-accent">
+            <span class="card-number">02 / СТИЛЬ</span>
+            <div class="card-icon" aria-hidden="true">✳</div>
+            <h3>CSS</h3>
+            <p>Добавляет цвета, отступы и адаптивность, чтобы сайтом было удобно пользоваться.</p>
+          </article>
+          <article class="step-card">
+            <span class="card-number">03 / ПУБЛИКАЦИЯ</span>
+            <div class="card-icon" aria-hidden="true">↗</div>
+            <h3>GitHub Pages</h3>
+            <p>Публикует готовые файлы в интернете — без отдельного сервера и лишних программ.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="result section" id="result" aria-labelledby="result-title">
+        <div class="section-label"><span>03</span> ЧТО ДАЛЬШЕ</div>
+        <div class="result-panel">
+          <div>
+            <p class="eyebrow">КАЖДЫЙ ПРОЕКТ — НОВЫЙ ОПЫТ</p>
+            <h2 id="result-title">Сначала одна страница.<br>Потом — целый мир.</h2>
+          </div>
+          <p>
+            Этот сайт собран только из HTML и CSS. Следующий шаг — опубликовать его,
+            проверить работу по HTTPS и продолжить экспериментировать.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>веб с нуля</span>
+      </a>
+      <p>Сделано с интересом к тому, как устроен интернет.</p>
+      <a class="back-to-top" href="#top">Наверх ↑</a>
+    </footer>
+  </body>
+</html>
